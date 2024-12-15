@@ -37,8 +37,11 @@ An example of clustering large numbers of markers on the map.
 
 Visualizing and filtering markers by provinces.
 
+![9](https://github.com/user-attachments/assets/022f7718-6fe4-4285-aca2-0d5dfdbfe259)
 
 Dynamic layers and SVG-based province coloring.
+
+![6](https://github.com/user-attachments/assets/248b3f96-7ca8-478d-86d0-0ea545e8793d)
 
 Open Source Contribution
 This project is open-source, and I hope it can help you improve your knowledge of:
