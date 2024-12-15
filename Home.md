@@ -2,7 +2,7 @@
 This project is a comprehensive example of building a scalable and feature-rich application, particularly when working with map-based solutions. It showcases effective data management, advanced React techniques, and the integration of calendars, Redux, and React Query for seamless state and data handling.
 
 ### Key Features:
-## 1. Marker Management and Clustering
+# 1. Marker Management and Clustering
 Display multiple marker types, including dynamic markers for different categories.
 Use clustering to manage and visualize large datasets of map points efficiently.
 # 2. Layered Filtering and Custom Maps
