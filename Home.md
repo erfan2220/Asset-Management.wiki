@@ -26,8 +26,8 @@ Customize tables and other UI components to meet unique requirements.
 Screenshots
 Here are some images to give you an idea of the project's capabilities:
 
-Screenshots
-Here are some images to give you an idea of the project's capabilities:
+### Screenshots
+### Here are some images to give you an idea of the project's capabilities:
 
 ![3](https://github.com/user-attachments/assets/74a2c8de-286e-4165-80c1-691735ef163e)
 
